@@ -1,0 +1,22 @@
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\bin\Debug\Kamyonet.exe.config
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\bin\Debug\Kamyonet.exe
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\bin\Debug\Kamyonet.pdb
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\obj\Debug\Kamyonet.csproj.AssemblyReference.cache
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\obj\Debug\Kamyonet.Form1.resources
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\obj\Debug\Kamyonet.Properties.Resources.resources
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\obj\Debug\Kamyonet.csproj.GenerateResource.cache
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\obj\Debug\Kamyonet.csproj.CoreCompileInputs.cache
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\obj\Debug\Kamyonet.exe
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\obj\Debug\Kamyonet.pdb
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kamyonet\obj\Debug\Kamyonet.exe.config
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\bin\Debug\Kamyonet.exe.config
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\bin\Debug\Kamyonet.exe
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\bin\Debug\Kamyonet.pdb
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\obj\Debug\Kamyonet.csproj.AssemblyReference.cache
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\obj\Debug\Kamyonet.exe.config
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\obj\Debug\Kamyonet.Form1.resources
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\obj\Debug\Kamyonet.Properties.Resources.resources
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\obj\Debug\Kamyonet.csproj.GenerateResource.cache
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\obj\Debug\Kamyonet.csproj.CoreCompileInputs.cache
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\obj\Debug\Kamyonet.exe
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kamyonet\obj\Debug\Kamyonet.pdb

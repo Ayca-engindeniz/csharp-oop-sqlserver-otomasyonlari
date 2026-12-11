@@ -1,0 +1,22 @@
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\bin\Debug\Kitap.exe.config
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\bin\Debug\Kitap.exe
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\bin\Debug\Kitap.pdb
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\obj\Debug\Kitap.csproj.AssemblyReference.cache
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\obj\Debug\Kitap.Form1.resources
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\obj\Debug\Kitap.Properties.Resources.resources
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\obj\Debug\Kitap.csproj.GenerateResource.cache
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\obj\Debug\Kitap.csproj.CoreCompileInputs.cache
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\obj\Debug\Kitap.exe
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\obj\Debug\Kitap.pdb
+C:\Users\aycae\Desktop\VAPUR\Vapur\Kitap\obj\Debug\Kitap.exe.config
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\bin\Debug\Kitap.exe.config
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\bin\Debug\Kitap.exe
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\bin\Debug\Kitap.pdb
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\obj\Debug\Kitap.csproj.AssemblyReference.cache
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\obj\Debug\Kitap.exe.config
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\obj\Debug\Kitap.Form1.resources
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\obj\Debug\Kitap.Properties.Resources.resources
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\obj\Debug\Kitap.csproj.GenerateResource.cache
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\obj\Debug\Kitap.csproj.CoreCompileInputs.cache
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\obj\Debug\Kitap.exe
+C:\C# Form Projelerim\Nesne_Yonelimli_programlama_projeleri\Vapur\Kitap\obj\Debug\Kitap.pdb
